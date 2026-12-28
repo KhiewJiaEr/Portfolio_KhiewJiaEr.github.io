@@ -43,6 +43,19 @@
         margin-top: 35px;
     }
 
+    .experience_box {
+        padding: 25px 20px;
+    }
+
+    .experience_header {
+        flex-direction: column;
+    }
+
+    .experience_meta {
+        align-items: flex-start;
+        text-align: left;
+    }
+
     .work_section .work_container .box.b-1,
     .work_section .work_container .box.b-2,
     .work_section .work_container .box.b-3,
